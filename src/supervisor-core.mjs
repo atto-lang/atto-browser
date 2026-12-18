@@ -477,7 +477,7 @@ export class TenantSupervisor {
       this.#failure(source,source.generation,'E_REMOTE_ID_EXHAUSTED');return;
     }
     // Canonical signed i64 little-endian wire contract shared with the Rust
-    // compiler and atto-source.wasm.
+    // compiler and atto-runtime.wasm.
     const buffer=new ArrayBuffer(8);
     new DataView(buffer).setBigInt64(0,message.value,true);
     const sequence=++this.next_internal_id;
