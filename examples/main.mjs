@@ -6,7 +6,7 @@ try{
   requestedCapabilities:["clock"],grantedCapabilities:["clock"],
   host:{clockMs:()=>performance.now()}
  });
- output.textContent="Oreslang core WASM ABI "+rt.instance.exports.ores_rt_abi_version()+
+ output.textContent="AttoLang core WASM ABI "+rt.instance.exports.ores_rt_abi_version()+
     "; 2 + 3 = "+rt.instance.exports.ores_rt_add(2,3)+
     "; clock = "+rt.instance.exports.ores_rt_clock_ms();
 }catch(error){output.textContent="Failed: "+error.message;console.error(error)}

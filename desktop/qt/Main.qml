@@ -10,7 +10,7 @@ ApplicationWindow {
     height: 760
     minimumWidth: 750
     minimumHeight: 480
-    title: "Oreslang Browser — Native Qt shell"
+    title: "AttoLang Browser — Native Qt shell"
     color: "#121a28"
 
     Shortcut {
@@ -53,7 +53,7 @@ ApplicationWindow {
                 anchors.rightMargin: 13
                 spacing: 9
                 Label {
-                    text: "◈  Oreslang"
+                    text: "◈  AttoLang"
                     color: "#dbeafe"
                     font.bold: true
                     font.pixelSize: 18
@@ -65,7 +65,7 @@ ApplicationWindow {
                 }
                 Item { Layout.fillWidth: true }
                 Label {
-                    text: BrowserBackend.connected ? "Oreslang backend connected"
+                    text: BrowserBackend.connected ? "AttoLang backend connected"
                                                    : "Backend unavailable"
                     color: BrowserBackend.connected ? "#86efac" : "#fca5a5"
                 }
@@ -165,7 +165,7 @@ ApplicationWindow {
                 TextField {
                     id: address
                     Layout.fillWidth: true
-                    placeholderText: "Enter a URL — handled by Oreslang"
+                    placeholderText: "Enter a URL — handled by AttoLang"
                     text: BrowserBackend.activeUrl
                     enabled: BrowserBackend.connected && BrowserBackend.activeTabId.length > 0
                     selectByMouse: true
@@ -207,7 +207,7 @@ ApplicationWindow {
                     Layout.alignment: Qt.AlignHCenter
                     text: BrowserBackend.connected ?
                               "Renderer integration is not yet available" :
-                              "Oreslang backend library not connected"
+                              "AttoLang backend library not connected"
                     color: "#f8fafc"
                     font.pixelSize: 23
                     font.bold: true
@@ -217,7 +217,7 @@ ApplicationWindow {
                 Label {
                     Layout.alignment: Qt.AlignHCenter
                     Layout.fillWidth: true
-                    text: "Qt Quick is the privileged UI only. The Oreslang backend " +
+                    text: "Qt Quick is the privileged UI only. The AttoLang backend " +
                           "must manage tabs, navigation, permissions, notifications, " +
                           "service workers, and isolated renderer processes. " +
                           "No website is rendered by Qt and no WebView fallback is used."
@@ -245,7 +245,7 @@ ApplicationWindow {
                 anchors.verticalCenter: parent.verticalCenter
                 anchors.left: parent.left
                 anchors.leftMargin: 12
-                text: "Native Qt 6/QML shell   ·   Oreslang backend via C ABI v1   ·   No WebEngine"
+                text: "Native Qt 6/QML shell   ·   AttoLang backend via C ABI v1   ·   No WebEngine"
                 color: "#b7c6db"
                 font.pixelSize: 11
             }
